@@ -17,10 +17,10 @@ Należy zarejestrować pochodzenia z którego ma dostęp apliakcja API Google.
 a) W miejscu Autoryzowane źródła Java Script należy wprowadzić pochodzenie aplikacji
 nazwe domeny/numer localhost.
 VI. Gdy powstanie klient OAuth należy skopiować identyfikator klienta w kodzie należy w meta name w miejscu content wpisać ID clienta.
-![BIBILO2](https://lh4.googleusercontent.com/xJ0eNI_Lusw16Nj9mDwGm7bZ5O9rAIbyLld8WFWpYkNSojNFzRHR7ZBMpU_ZQmadt0dqDCCINoo72sQ=w1920-h974-rw)
+![BIBILO2](https://lh6.googleusercontent.com/KEntunFjc9wpe1zuqE8VRNReTAI7svOOZVmIQ5S1xBfizpcblFC4eOoZsDeaTNmqIm_Zif6lVAXdZTE=w1920-h925-rw)
 
 VII. W scripcie należy załadować bibliotekę 
-![BIBLIO](/uploads/38121e791082bddeb13e221b978ebbfe/BIBLIO.png)
+![BIBLIO](https://lh6.googleusercontent.com/Y41G_yKp2OSw-SiUw_nP6jnAM-Z86jqrgmgTtSWXPiGiV-AInpvoxZNrCmOmEWevEAUK61hGHwHKpVI=w1920-h925-rw)
 VIII.Dodać przycisk zaloguj się oraz dodać do scriptu funkcję która będzie pobierać dane o użytkowniku z konta google.
 ![script_funckja_api](https://lh4.googleusercontent.com/xJ0eNI_Lusw16Nj9mDwGm7bZ5O9rAIbyLld8WFWpYkNSojNFzRHR7ZBMpU_ZQmadt0dqDCCINoo72sQ=w1920-h974-rw)
 IX. Po zalogowaniu się przez konto google pokażą się dane użytkownika.
