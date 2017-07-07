@@ -5,7 +5,7 @@ I. Przejdź do API Console https://console.developers.google.com/projectselector
 II.Stwórz tam projekt.
 III. Na pasku bocznym wybierz Dane logowania a następnie ekranem zgody OAuth. Wybierz/Wpisz adres email oraz podaj nazwę produktu i nacisńij zapisz.
 
-![api1](/uploads/49b64fd101fbcbbf30875c0e9f012975/api1.png)
+![](https://drive.google.com/file/d/0B9jWuJ-zEsTcamR5a2sydHZOc0E/view)
  
 IV.Następnie przejź do zakładki Dane logowania, naciśnij utwórz dane logowania i wciśnij ID klienta OAuth.
 
